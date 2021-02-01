@@ -147,6 +147,27 @@ about.html
 {% endblock content %} 
 ```
 
+### add bootstrap and css 
+create the static folder because dejango use the file for css and js in static folder.
+create static - blog - main.css
+blog - base.html
+```
+{% load static %} # to load static folder
+```
+link usage
+dejango can use the name of URL which we set before on url.py
+```
+urlpatterns = [
+    path('home/', views.home, name='blog-home'),
+    path('about/', views.about, name='blog-about'),
+]
+```
+blog - templates - blog - base.html
+```
+<a class="nav-item nav-link" href="{% url 'blog-home' %}">Home</a>
+<a class="nav-item nav-link" href="{% url 'blog-about' %}">About</a>
+```
+
 
 
 
