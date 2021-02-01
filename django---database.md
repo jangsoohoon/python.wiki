@@ -1,0 +1,9 @@
+### migrate
+install migrate
+```
+python manage.py migrate
+```
+update and apply changes 
+```
+python manage.py makemigrations
+```
