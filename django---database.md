@@ -160,3 +160,10 @@ def about(request):
   return render(request,'blog/about.html', {'title':'About'} )
 # Create your views here.
 ```
+
+change date format 
+[https://docs.djangoproject.com/en/2.1/ref/templates/builtins/#date](data format link)
+```
+<small class="text-muted">{{ post.date_posted | date:"F d, Y" }}</small>
+```
+
