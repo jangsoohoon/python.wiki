@@ -10,3 +10,8 @@ encoder.fit(serverity_df["serverity"])
 X_train_encoded = encoder.transform(serverity_df["serverity"])
 print(encoder.classes_)
 ```
+
+### get data in on column by splitting and lower and strip
+```
+serverity_df["serverity"] = serverity_df.issue.str.lower().str.split('-').str[-1].str.strip()
+```
