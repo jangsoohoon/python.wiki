@@ -15,3 +15,11 @@ print(encoder.classes_)
 ```
 serverity_df["serverity"] = serverity_df.issue.str.lower().str.split('-').str[-1].str.strip()
 ```
+
+### resolve issues 'float' object has no attribute 'lower' reading the data from csv file
+```
+# change type to str when making the dataframe
+component_df = pd.DataFrame(record_df["component"].astype(str))
+print(component_df["component"])
+total_component = list(set([component.lower() for component in component_df["component"]]))
+```
