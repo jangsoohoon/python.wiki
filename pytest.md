@@ -101,6 +101,20 @@ def setup(request):
     * Module - Run once when the module goes in scope
     * Session - The fixture is run when pytest starts
 
+### Test Fixture Return Objects and Params
+* Test Fixtures can optionally return data which can be used in the test
+* The optional "params" array argument in the fixture decorator can be used to specify the data returned to the test.
+* when a "params" argument is specified then the test will be called one time with each value specified.
+
+```
+@pytest.fixture(params=[1,2])
+def setupData(request):
+    return request.param
+
+def test1(setupData):
+    print(setupData)
+```
+
 
 
 
